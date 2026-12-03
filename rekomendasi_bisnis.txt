@@ -1,0 +1,9 @@
+REKOMENDASI BISNIS (berdasarkan data dummy)
+
+1. Stok menu terlaris: siapkan bahan lebih banyak untuk 'Paket Hemat - Ayam+Nasi+Lalap+Sambal' (363 item) dan 'Paket Hemat - Ayam+Nasi+Lalap+Sambal+Tahu dan Tempe' (361 item); keduanya hampir sama laris. Menu dengan estimasi keuntungan total terbesar: 'Paket Hemat - Ayam+Nasi+Lalap+Sambal+Tahu dan Tempe'.
+
+2. Tenaga kerja & persiapan di jam ramai: jam 13.00 dan 19.00 menyumbang 27% transaksi. Siapkan porsi dan tambahan tenaga 30-60 menit sebelum jam tersebut.
+
+3. Belanja bahan per hari: omzet akhir pekan rata-rata Rp168,863 vs hari biasa Rp136,256 (24% lebih tinggi). Naikkan belanja bahan menjelang Sabtu-Minggu; hari paling sepi adalah Rabu.
+
+4. Jam sepi (sekitar pukul 16.00): manfaatkan untuk menyiapkan bahan atau beri promo kecil.
